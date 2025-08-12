@@ -1,0 +1,8 @@
+- Useful websites:
+https://httpbin.org/ - A simple HTTP Request & Response Service.
+https://www.w3.org/TR/beacon/ - Useful when you need to send data and don't require a response.
+https://putsreq.com/ - It's a website that gives you a temporary web address to catch and examine any data sent to it from other apps.
+https://www.w3.org/TR/intersection-observer/ - Intersection Observer (Chapter 1/ 01_05)
+https://localforage.github.io/localForage/ - Simplified IndexedDB with localForage
+
+- Have a look at CSS Houdini and HTML Canvas.
